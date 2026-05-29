@@ -205,4 +205,4 @@ the exact missing piece.
 
 ## License
 
-See repository for license details.
+[MIT](LICENSE) © Artem Kolesnikov
