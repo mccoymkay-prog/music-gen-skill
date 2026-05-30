@@ -179,11 +179,10 @@ editable.
 ```
 SKILL.md                  Skill definition + instructions Claude follows
 README.md                 This file
+LICENSE                   MIT license
 scripts/
   render.sh               MIDI → audio renderer + environment probe (--check)
   melody_example.py       Reference multi-track mido composition
-wiki/                     Obsidian-style project knowledge base (see CLAUDE.md)
-CLAUDE.md                 Wiki schema / conventions
 ```
 
 ---
